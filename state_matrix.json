@@ -1,0 +1,66 @@
+{
+  "run_date": "2026-12-07",
+  "simulation": "scripted HTTP-level simulation (no real browser); wait simulated by close/reopen, no real 5-minute or 1-hour wait",
+  "rows": [
+    {
+      "variant": "variant1",
+      "strategy": "persistent-profile",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": true,
+      "unsaved_value_survived": "yes",
+      "approval_action_survived": "yes",
+      "duration_ms": 99
+    },
+    {
+      "variant": "variant1",
+      "strategy": "runtime-pause",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": true,
+      "unsaved_value_survived": "yes",
+      "approval_action_survived": "yes",
+      "duration_ms": 253
+    },
+    {
+      "variant": "variant1",
+      "strategy": "reconstruction",
+      "mode": "reconstructed",
+      "cookies_survived": false,
+      "original_page_survived": true,
+      "unsaved_value_survived": "reconstructed",
+      "approval_action_survived": "reconstructed",
+      "duration_ms": 108
+    },
+    {
+      "variant": "variant2",
+      "strategy": "persistent-profile",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": false,
+      "unsaved_value_survived": "no",
+      "approval_action_survived": "no",
+      "duration_ms": 66
+    },
+    {
+      "variant": "variant2",
+      "strategy": "runtime-pause",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": false,
+      "unsaved_value_survived": "no",
+      "approval_action_survived": "no",
+      "duration_ms": 227
+    },
+    {
+      "variant": "variant2",
+      "strategy": "reconstruction",
+      "mode": "reconstructed",
+      "cookies_survived": false,
+      "original_page_survived": false,
+      "unsaved_value_survived": "reconstructed",
+      "approval_action_survived": "reconstructed",
+      "duration_ms": 82
+    }
+  ]
+}

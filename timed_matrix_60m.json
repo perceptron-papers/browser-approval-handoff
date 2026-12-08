@@ -1,0 +1,114 @@
+{
+  "run_id": "timed-60m-rerun-2026-12-07",
+  "run_date": "2026-12-08",
+  "label": "60m-rerun",
+  "wait_target_seconds": 3600,
+  "wait_actual_seconds": 3600.7,
+  "total_wall_seconds": 3602.2,
+  "simulation": "scripted HTTP-level simulation (no real browser); wait is REAL elapsed wall-clock time",
+  "previous_attempt": "timed-60m-2026-12-07 interrupted by runtime restart ~45 min in; not counted",
+  "interruptions_and_relaunches": [
+    {
+      "time": "2026-12-07T23:44:28+0000",
+      "ts": 1796687068.953172,
+      "kind": "planned_pause",
+      "detail": "runtime-pause server killed at start of wait (by design); will be relaunched against its persisted state file at resume"
+    },
+    {
+      "time": "2026-12-08T00:44:19+0000",
+      "ts": 1796690659.0566602,
+      "kind": "planned_relaunch",
+      "detail": "runtime-pause server down at resume; relaunching against existing state file /home/hatch/workspace/goals/perceptron-papers-blog-management/hidden_files/backlog/browser-approval-handoff/artifacts/timed/60m-rerun/server_state_runtime-pause.json"
+    }
+  ],
+  "unplanned_deaths": [],
+  "rows": [
+    {
+      "variant": "variant1",
+      "strategy": "persistent-profile",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": true,
+      "unsaved_value_survived": "yes",
+      "approval_action_survived": "yes",
+      "begin_time": "2026-12-07T23:44:18+0000",
+      "resume_time": "2026-12-08T00:44:19+0000",
+      "elapsed_wait_seconds": 3600.7,
+      "retry_note": "retry status 200, count after retry 1",
+      "conditions": "as designed"
+    },
+    {
+      "variant": "variant2",
+      "strategy": "persistent-profile",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": false,
+      "unsaved_value_survived": "no",
+      "approval_action_survived": "no",
+      "begin_time": "2026-12-07T23:44:18+0000",
+      "resume_time": "2026-12-08T00:44:19+0000",
+      "elapsed_wait_seconds": 3600.7,
+      "retry_note": "submit with lost value: status 400",
+      "conditions": "as designed"
+    },
+    {
+      "variant": "variant1",
+      "strategy": "runtime-pause",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": true,
+      "unsaved_value_survived": "yes",
+      "approval_action_survived": "yes",
+      "begin_time": "2026-12-07T23:44:18+0000",
+      "resume_time": "2026-12-08T00:44:19+0000",
+      "elapsed_wait_seconds": 3600.7,
+      "retry_note": "retry status 200, count after retry 1",
+      "conditions": "as designed"
+    },
+    {
+      "variant": "variant2",
+      "strategy": "runtime-pause",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": false,
+      "unsaved_value_survived": "no",
+      "approval_action_survived": "no",
+      "begin_time": "2026-12-07T23:44:18+0000",
+      "resume_time": "2026-12-08T00:44:19+0000",
+      "elapsed_wait_seconds": 3600.7,
+      "retry_note": "submit with lost value: status 400",
+      "conditions": "as designed"
+    },
+    {
+      "variant": "variant1",
+      "strategy": "reconstruction",
+      "mode": "reconstructed",
+      "cookies_survived": false,
+      "original_page_survived": true,
+      "unsaved_value_survived": "reconstructed",
+      "approval_action_survived": "reconstructed",
+      "begin_time": "2026-12-07T23:44:18+0000",
+      "resume_time": "2026-12-08T00:44:19+0000",
+      "elapsed_wait_seconds": 3600.8,
+      "retry_note": "retry status 200, count after retry 1",
+      "conditions": "as designed"
+    },
+    {
+      "variant": "variant2",
+      "strategy": "reconstruction",
+      "mode": "reconstructed",
+      "cookies_survived": false,
+      "original_page_survived": false,
+      "unsaved_value_survived": "reconstructed",
+      "approval_action_survived": "reconstructed",
+      "begin_time": "2026-12-07T23:44:18+0000",
+      "resume_time": "2026-12-08T00:44:19+0000",
+      "elapsed_wait_seconds": 3600.8,
+      "retry_note": "retry status 200, count after retry 1",
+      "conditions": "as designed"
+    }
+  ],
+  "assertions_total": 25,
+  "assertions_passed": 25,
+  "failures": []
+}

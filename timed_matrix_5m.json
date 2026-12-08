@@ -1,0 +1,93 @@
+{
+  "run_id": "timed-5m-2026-12-07",
+  "run_date": "2026-12-07",
+  "label": "5m",
+  "wait_target_seconds": 300,
+  "wait_actual_seconds": 300.0,
+  "begin_phase_seconds": 1.3,
+  "total_wall_seconds": 302.1,
+  "simulation": "scripted HTTP-level simulation (no real browser); wait is REAL elapsed wall-clock time",
+  "rows": [
+    {
+      "variant": "variant1",
+      "strategy": "persistent-profile",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": true,
+      "unsaved_value_survived": "yes",
+      "approval_action_survived": "yes",
+      "begin_time": "2026-12-07T22:50:42+0000",
+      "resume_time": "2026-12-07T22:55:43+0000",
+      "elapsed_wait_seconds": 300.6,
+      "retry_note": "retry status 200, count after retry 1"
+    },
+    {
+      "variant": "variant2",
+      "strategy": "persistent-profile",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": false,
+      "unsaved_value_survived": "no",
+      "approval_action_survived": "no",
+      "begin_time": "2026-12-07T22:50:42+0000",
+      "resume_time": "2026-12-07T22:55:43+0000",
+      "elapsed_wait_seconds": 300.6,
+      "retry_note": "submit with lost value: status 400"
+    },
+    {
+      "variant": "variant1",
+      "strategy": "runtime-pause",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": true,
+      "unsaved_value_survived": "yes",
+      "approval_action_survived": "yes",
+      "begin_time": "2026-12-07T22:50:42+0000",
+      "resume_time": "2026-12-07T22:55:43+0000",
+      "elapsed_wait_seconds": 300.6,
+      "retry_note": "retry status 200, count after retry 1"
+    },
+    {
+      "variant": "variant2",
+      "strategy": "runtime-pause",
+      "mode": "resumed",
+      "cookies_survived": true,
+      "original_page_survived": false,
+      "unsaved_value_survived": "no",
+      "approval_action_survived": "no",
+      "begin_time": "2026-12-07T22:50:42+0000",
+      "resume_time": "2026-12-07T22:55:43+0000",
+      "elapsed_wait_seconds": 300.6,
+      "retry_note": "submit with lost value: status 400"
+    },
+    {
+      "variant": "variant1",
+      "strategy": "reconstruction",
+      "mode": "reconstructed",
+      "cookies_survived": false,
+      "original_page_survived": true,
+      "unsaved_value_survived": "reconstructed",
+      "approval_action_survived": "reconstructed",
+      "begin_time": "2026-12-07T22:50:42+0000",
+      "resume_time": "2026-12-07T22:55:43+0000",
+      "elapsed_wait_seconds": 300.6,
+      "retry_note": "retry status 200, count after retry 1"
+    },
+    {
+      "variant": "variant2",
+      "strategy": "reconstruction",
+      "mode": "reconstructed",
+      "cookies_survived": false,
+      "original_page_survived": false,
+      "unsaved_value_survived": "reconstructed",
+      "approval_action_survived": "reconstructed",
+      "begin_time": "2026-12-07T22:50:42+0000",
+      "resume_time": "2026-12-07T22:55:43+0000",
+      "elapsed_wait_seconds": 300.6,
+      "retry_note": "retry status 200, count after retry 1"
+    }
+  ],
+  "assertions_total": 25,
+  "assertions_passed": 25,
+  "failures": []
+}
